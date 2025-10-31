@@ -34,7 +34,7 @@ keycloak:
   destinationNamespace: rhbk
   source:
     repoUrl:
-    targetRevision:
+    targetRevision: fixing-keyloack 
     path: kafka-workshop/keycloak
   values:
     host: sso
