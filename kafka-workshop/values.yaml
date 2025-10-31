@@ -1,28 +1,28 @@
 workshop:
   gitops:
     source:
-      repoUrl: https://github.com/streams-kafka-workshop/helm.git
-      targetRevision: main
+      repoUrl: https://github.com/snoussi/streams-kafka-workshop-helm.git
+      targetRevision: fixing-keyloack
   amqstreams:
     source:
-      repoUrl: https://github.com/streams-kafka-workshop/helm.git
-      targetRevision: main
+      repoUrl: https://github.com/snoussi/streams-kafka-workshop-helm.git
+      targetRevision: fixing-keyloack
   keycloak:
     source:
-      repoUrl: https://github.com/streams-kafka-workshop/helm.git
-      targetRevision: main
+      repoUrl: https://github.com/snoussi/streams-kafka-workshop-helm.git
+      targetRevision: fixing-keyloack
   globex:
     source:
-      repoUrl: https://github.com/streams-kafka-workshop/helm.git
-      targetRevision: main
+      repoUrl: https://github.com/snoussi/streams-kafka-workshop-helm.git
+      targetRevision: fixing-keyloack
   service_registry:
     source:
-      repoUrl: https://github.com/streams-kafka-workshop/helm.git
-      targetRevision: main
+      repoUrl: https://github.com/snoussi/streams-kafka-workshop-helm.git
+      targetRevision: fixing-keyloack
   globex_cdc:
     source:
-      repoUrl: https://github.com/streams-kafka-workshop/helm.git
-      targetRevision: main
+      repoUrl: https://github.com/snoussi/streams-kafka-workshop-helm.git
+      targetRevision: fixing-keyloack
   argocd:
     namespace:
       syncwave: "-1"
@@ -42,8 +42,8 @@ workshop:
 devspaces:
   devspaces:
     source:
-      repoUrl: https://github.com/streams-kafka-workshop/helm.git
-      targetRevision: main
+      repoUrl: https://github.com/snoussi/streams-kafka-workshop-helm.git
+      targetRevision: fixing-keyloack
   argocd:
     devspaces:
       syncwave: "-1"
